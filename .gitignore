@@ -1,0 +1,6 @@
+node_modules/
+.npm-cache/
+release/
+scripts/smoke.cjs
+*.log
+.DS_Store

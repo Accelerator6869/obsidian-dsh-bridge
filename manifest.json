@@ -1,0 +1,10 @@
+{
+  "id": "dsh-bridge",
+  "name": "DSH Bridge (DeepSeek Harness)",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "在 Obsidian 中调用 DeepSeek Harness 撰写/修正文档，并将 DSH 工作区与会话生成的内容方便地导入 Obsidian。",
+  "author": "dsh",
+  "authorUrl": "https://github.com/deepseek-ai/deepseek-harness",
+  "isDesktopOnly": true
+}

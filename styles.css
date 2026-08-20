@@ -1,0 +1,175 @@
+/* DSH Bridge 插件样式 */
+
+.dsh-bridge-modal .modal-content {
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+.dsh-bridge-input-wide {
+  width: 100%;
+  min-width: 320px;
+}
+
+.dsh-bridge-muted {
+  opacity: 0.65;
+  font-size: 0.9em;
+}
+
+.dsh-bridge-warn {
+  color: var(--text-warning);
+}
+
+.dsh-bridge-tabs {
+  display: flex;
+  gap: 4px;
+  margin: 8px 0;
+}
+
+.dsh-bridge-tab {
+  padding: 4px 12px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  color: var(--text-muted);
+}
+
+.dsh-bridge-tab.is-active {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+  border-color: var(--interactive-accent);
+}
+
+.dsh-bridge-result-body {
+  max-height: 45vh;
+  overflow-y: auto;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+  padding: 12px;
+  margin: 8px 0;
+  background: var(--background-primary);
+}
+
+.dsh-bridge-source {
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: 0.92em;
+  max-height: 45vh;
+  overflow-y: auto;
+  padding: 10px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+}
+
+.dsh-bridge-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.dsh-bridge-btn {
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-secondary);
+  color: var(--text-normal);
+}
+
+.dsh-bridge-btn:hover {
+  background: var(--background-modifier-hover);
+}
+
+.dsh-bridge-footer {
+  border-top: 1px solid var(--background-modifier-border);
+  padding-top: 12px;
+}
+
+.dsh-bridge-new-note {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+  padding: 12px;
+  margin: 10px 0;
+}
+
+/* 工作区文件列表 */
+.dsh-bridge-file-list,
+.dsh-bridge-session-list {
+  max-height: 45vh;
+  overflow-y: auto;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+  padding: 4px;
+}
+
+.dsh-bridge-file-row,
+.dsh-bridge-session-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.dsh-bridge-file-row:hover,
+.dsh-bridge-session-row:hover {
+  background: var(--background-modifier-hover);
+}
+
+.dsh-bridge-file-row.is-selected {
+  background: var(--background-modifier-hover);
+}
+
+.dsh-bridge-file-name {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.dsh-bridge-file-name span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dsh-bridge-badge {
+  font-size: 0.75em;
+  padding: 2px 8px;
+  border-radius: 10px;
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+  flex-shrink: 0;
+}
+
+/* 会话 */
+.dsh-bridge-session-row {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.dsh-bridge-session-title {
+  font-weight: 600;
+}
+
+.dsh-bridge-session-detail {
+  max-height: 50vh;
+  overflow-y: auto;
+}
+
+.dsh-bridge-session-detail h3 {
+  margin-top: 14px;
+  margin-bottom: 6px;
+}
+
+.dsh-bridge-turn {
+  margin: 8px 0;
+}
+
+/* 状态栏 */
+.dsh-bridge-status {
+  font-size: 0.85em;
+  color: var(--text-muted);
+}
